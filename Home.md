@@ -9,6 +9,7 @@ Technologies:
 - Google Play services 33
 - Google Repository 36
 
-Currently, this project only grabs a string from a Firebase database and displays it.
+Currently, this project only grabs a list of shopping items from Firebase and displays them.
+The user has the ability to add new items to the list.
 
 Ideally, it will soon be an app that can take a map of a store and a grocery list and highlight where each item is.
