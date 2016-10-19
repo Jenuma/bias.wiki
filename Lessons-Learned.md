@@ -15,4 +15,11 @@ However, I needed to be able to toggle the bit. In the Stack Overflow question I
 txtView.setPaintFlags(txtView.getPaintFlags() ^ Paint.STRIKE-THRU-TEXT_FLAG);
 ```
 
-The XOR operator `^` will turn only the strike-through bit on if it's off, and will turn only the strike-through bit off if it's on. The XOR, or 'exclusive OR' operator, works by resolving to `1` if _exclusively_ one of the bits are on, and `0` otherwise. So when the bit is off, XOR will compare `0` and `1` and resolve to `1`. But if the bit is on, XOR will compare `1` and `1` and resolve to `0`. 
+The XOR operator `^` will turn only the strike-through bit on if it's off, and will turn only the strike-through bit off if it's on. The XOR, or 'exclusive OR' operator, works by resolving to `1` if _exclusively_ one of the bits are on, and `0` otherwise. So when the bit is off, XOR will compare `0` and `1` and resolve to `1`. But if the bit is on, XOR will compare `1` and `1` and resolve to `0`.
+
+# Extending ArrayAdapter
+I've actually learned a lot trying this, but the biggest thing I want to document right now is that _you must pass your list to the superclass constructor as well_ or the list won't populate.
+
+I also learned that trying to iterate through a `ListView` directly will make you have a bad time, since the only children views you can access are the ones that are currently visible. Extending `ArrayAdapter` is the correct way to apply logic to the list.
+
+I need to delve deeper into this, but I now know that Android recycles views when doing things like scrolling so that the experience is smoother.
