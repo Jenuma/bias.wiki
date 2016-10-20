@@ -1,6 +1,5 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
-* Limit number of characters that can be stored
 * Add support for quantities and/or units
 * Authentication to prevent anyone from accessing my database
 * Add mapping ability
