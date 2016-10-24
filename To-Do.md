@@ -1,13 +1,14 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
-* Add support for quantities and/or units
 * Authentication to prevent anyone from accessing my database
-* Add mapping ability
-* Add support for multiple lists (how? users can have many lists? authenticate to access a list? etc.)
-* Add ability to edit items (might not be super important, will contemplate)
+* Setup separate databases for test and production
 * Look into using fragments instead of new activities for everything
 * Look into using worker threads for database queries instead of the main thread
 * Refactor code to be more manageable
+* Add support for quantities and/or units
+* Add mapping ability
+* Add support for multiple lists (how? users can have many lists? authenticate to access a list? etc.)
+* Add ability to edit items (might not be super important, will contemplate)
 * Add unit tests
 * Add documentation
 
