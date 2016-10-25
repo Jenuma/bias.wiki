@@ -1,7 +1,8 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
-* Authentication to prevent anyone from accessing my database
 * Setup separate databases for test and production
+* Add loading icons to activities to let the user know action is being taken
+* Add error messages
 * Look into using fragments instead of new activities for everything
 * Look into using worker threads for database queries instead of the main thread
 * Refactor code to be more manageable
