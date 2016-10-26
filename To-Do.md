@@ -2,16 +2,13 @@ I don't feel like making a kanban board for this yet, so I'm making another to d
 
 * Setup separate databases for test and production
 * Add loading icons to activities to let the user know action is being taken
-* Add error messages
 * Look into using fragments instead of new activities for everything
 * Look into using worker threads for database queries instead of the main thread
-* Refactor code to be more manageable
 * Add support for quantities and/or units
 * Add mapping ability
 * Add support for multiple lists (how? users can have many lists? authenticate to access a list? etc.)
 * Add ability to edit items (might not be super important, will contemplate)
 * Add unit tests
-* Add documentation
 
 ## Play Store Adaptation
 1. Biggest problem: everybody's store is different.
