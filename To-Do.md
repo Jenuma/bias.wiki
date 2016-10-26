@@ -1,6 +1,5 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
-* Setup separate databases for test and production
 * Add loading icons to activities to let the user know action is being taken
 * Look into using fragments instead of new activities for everything
 * Look into using worker threads for database queries instead of the main thread
