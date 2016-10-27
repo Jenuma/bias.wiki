@@ -23,3 +23,10 @@ I've actually learned a lot trying this, but the biggest thing I want to documen
 I also learned that trying to iterate through a `ListView` directly will make you have a bad time, since the only children views you can access are the ones that are currently visible. Extending `ArrayAdapter` is the correct way to apply logic to the list.
 
 I need to delve deeper into this, but I now know that Android recycles views when doing things like scrolling so that the experience is smoother.
+
+# Threads
+I ran into a great deal of pain trying to get a simple `ProgressBar` to display over my `ListView` while it loaded data from the database. Turns out I didn't read the documentation closely enough, and there were plenty of awful Stack Overflow answers to lead me astray.
+
+I was trying to set the visibility of the progress bar in the `onPre/PostExecute()` blocks of the `AsyncTask`, but I thought I was going to be clever and run them on the UI thread explicitly by implementing a new `Runnable` and starting it.
+
+...you don't have to do that. Everything but `doInBackground()` is already running on the main thread. I also forgot to place my `adapter.notifyDataSetChanged()` in the right place, so the list wouldn't update until I clicked on a form field. Spent the whole time thinking my list was just in the way of the progress bar. Man.
