@@ -1,6 +1,5 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
-* Make crossed out text more distinguishable, possible red coloring
 * Add counter to show how many items remain uncrossed, possibly progress bar with "x of y items left"
 * Look into using fragments instead of new activities for everything
 * Add support for quantities and/or units
