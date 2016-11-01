@@ -12,6 +12,12 @@ I don't feel like making a kanban board for this yet, so I'm making another to d
     * What to do when user logged in as plain old email/pass user?
     * Allow multiple accounts with same email? Probably shouldn't...
 
+* Login Page
+    * This needs to be designed
+    * Option to login or signup with email/pass, maybe other methods
+    * No nav drawer here
+    * Login probably mandatory unless I add offline mode, which now is unlikely
+
 * Main/Home/Dashboard
     * This needs to be designed
     * Maybe instructions to swipe right for nav drawer to open?
