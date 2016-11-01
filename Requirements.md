@@ -1,3 +1,22 @@
+# General
+* User can have one shopping list.
+    * This may be too harsh... maybe multiple, but not unlimited. One for now.
+    * Microtransactions to unlock more lists? Probably also too harsh...
+* User can share their shopping list with [X] other users.
+    * Why not infinite? Only thing I can guess is slowing down their own app
+* User can switch between their shopping list and one that's been shared with them.
+* User can swipe the drawer out to see their list 
+* User can cross items in drawer list anytime (except login page)
+* List in the drawer should say how many items are checked out of how many total
+* List in the drawer should be expandable
+* User can go back to home page via drawer
+* User can sign out via the drawer
+* User can access sharing dashboard via drawer
+* Sharing dashboard lets user share list with others, remove shared users, remove all shared users, etc
+* Settings in the drawer?
+    * Maybe personalization options like theme
+* List probably needs to be filterable, searchable :slightly_frowning_face:
+
 # User Stories
 
 ## Shopping List
