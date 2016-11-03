@@ -1,5 +1,8 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
+* Bugs
+    * Cart list still seems to only show progress bar when explicitly sleeping, otherwise it just looks slow
+
 * Offline mode?
     * Would obviously have no sharing or automatic updating
     * Would have to give user choice to use offline at login screen
