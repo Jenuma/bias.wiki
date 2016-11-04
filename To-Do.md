@@ -1,7 +1,6 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
 * Bugs
-    * User can go to the activity they're currently in via nav drawer over and over indefinitely.
     * Cart list still seems to only show progress bar when explicitly sleeping, otherwise it just looks slow
 
 * Offline mode?
