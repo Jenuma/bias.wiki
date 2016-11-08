@@ -3,7 +3,7 @@ I don't feel like making a kanban board for this yet, so I'm making another to d
 * Bugs
     * Selecting "My List" allows user to launch an infinite number of whatever activity they're on!
     * Selecting an item in "My List" causes drawer to close. Need to set close behavior to false by default.
-    * Cart list still seems to only show progress bar when explicitly sleeping, otherwise it just looks slow
+    * Cart list still seems to only show progress bar when explicitly sleeping, otherwise it just looks slow.
     * Adding items rapidly breaks the app with `ConcurrentModificationException`.
         * This is probably because the `items` list in `Bias` is the reference for all the other lists.
         * I think I need to somehow decouple these lists from each other to prevent the race condition.
