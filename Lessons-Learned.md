@@ -32,4 +32,6 @@ I was trying to set the visibility of the progress bar in the `onPre/PostExecute
 ...you don't have to do that. Everything but `doInBackground()` is already running on the main thread. I also forgot to place my `adapter.notifyDataSetChanged()` in the right place, so the list wouldn't update until I clicked on a form field. Spent the whole time thinking my list was just in the way of the progress bar. Man.
 
 # Passing Objects
-I thought Java used exclusively pass-by-value. But the behavior I got trying to pass around copies of my global item array sure seems to be pass-by-reference. Spent an entire day trying to figure out why my assignment wasn't working. It still doesn't totally make sense.
+I thought Java used exclusively pass-by-value. But the behavior I got trying to pass around copies of my global item array sure seemed to be pass-by-reference. Spent an entire day trying to figure out why my assignment wasn't working.
+
+Basically, Java passes values when you pass objects, true - but it's the 4-byte address. There's no copying implicitly. So while I was passing my global list property to all the activities listening to it, I was basically passing a reference. That's why there was a race condition when adding or removing items too quickly.
