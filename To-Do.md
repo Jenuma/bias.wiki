@@ -1,6 +1,7 @@
 I don't feel like making a kanban board for this yet, so I'm making another to do list.
 
 * Bugs
+    * The first time you add something to the cart, it replaces the first item. After than `nextId` is set correctly.
     * Cart list needs loading indicator for when database change is detected
         * This might also solve issue where cart can't tell if it's empty or fetching for the first time
     * Adding items rapidly breaks the app with `ConcurrentModificationException`.
