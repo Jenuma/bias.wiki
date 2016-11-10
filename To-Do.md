@@ -2,6 +2,7 @@ I don't feel like making a kanban board for this yet, so I'm making another to d
 
 * Bugs
     * Cart list needs loading indicator for when database change is detected
+        * This might also solve issue where cart can't tell if it's empty or fetching for the first time
     * Adding items rapidly breaks the app with `ConcurrentModificationException`.
         * This is probably because the `items` list in `Bias` is the reference for all the other lists.
         * I think I need to somehow decouple these lists from each other to prevent the race condition.
